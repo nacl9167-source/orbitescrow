@@ -1,0 +1,12 @@
+{
+  "title": "AI model evaluation",
+  "employer": "Atlas",
+  "worker": "Nova",
+  "arbiter": "Polaris",
+  "milestones": [
+    { "id": 1, "title": "Dataset preparation", "amount": 1200, "sample": "atlas-eval/v1 | dataset | 1200 clean records | split 80:20" },
+    { "id": 2, "title": "Model benchmark", "amount": 2400, "sample": "atlas-eval/v1 | benchmark | 240 cases | score 94.2%" },
+    { "id": 3, "title": "Safety analysis", "amount": 3000, "sample": "atlas-eval/v1 | safety | 48 checks | 0 critical findings" },
+    { "id": 4, "title": "Final report", "amount": 900, "sample": "atlas-eval/v1 | report | 4 sections | revision 1" }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "orbit-escrow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Commit-reveal evaluation and atomic XLM settlement for AI agents on Stellar Testnet",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "vite build && node scripts/standalone.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "testnet": "node scripts/testnet.mjs",
+    "test:stellar-sdk": "node --test scripts/stellar/sdk.test.mjs",
+    "testnet:sdk": "node scripts/classic-testnet.mjs --sdk",
+    "testnet:native": "node scripts/classic-testnet.mjs --native",
+    "verify:proof": "node scripts/verify-proof.mjs",
+    "test:chrome": "node tests/chrome.mjs",
+    "test:responsive": "node tests/responsive.mjs",
+    "test:portable": "node tests/portable.mjs",
+    "testnet:classic": "node scripts/classic-testnet.mjs",
+    "test:worker": "node scripts/worker.mjs",
+    "verify:offline": "node scripts/verify-proof.mjs --offline",
+    "verify:live": "node scripts/verify-proof.mjs --live",
+    "verify:browser": "node scripts/verify-browser.mjs --offline",
+    "verify:classic": "node scripts/verify-classic.mjs --offline",
+    "build:contract": "stellar contract build --package orbit-escrow-soroban",
+    "sync:proof": "node scripts/sync-evidence.mjs",
+    "check:proof": "node scripts/sync-evidence.mjs --check",
+    "test:ui": "node tests/proof-ui.mjs",
+    "test:walkthrough": "node tests/walkthrough.mjs",
+    "test:submission": "node tests/submission.mjs",
+    "test:media": "node tests/media.mjs",
+    "package": "node scripts/package.mjs",
+    "check:delivery": "node scripts/check-delivery.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "playwright-core": "1.66.1",
+    "typescript": "5.9.3",
+    "vite": "6.4.6",
+    "vitest": "3.2.7"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.4.0"
+  }
+}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>ORBITESCROW · Submission kit</title>
+<style>
+*{box-sizing:border-box}
+:root{--fg:#f8fafc;--soft:#b7c6db;--cyan:#53dff5;--rule:#243249;--dark:#070b12}
+body{margin:0;background:var(--dark);color:var(--fg);font:16px/1.54 "Segoe UI",Arial,sans-serif}
+a{color:var(--cyan);text-underline-offset:4px;text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
+main,header,footer{width:min(1180px,92%);margin:auto}header,footer,.row,nav,strong{display:flex;align-items:center}
+header,footer,.row{justify-content:space-between;gap:12px}header{height:92px}
+strong{font:800 19px Arial;letter-spacing:.095em;gap:11px}nav{flex-wrap:wrap;gap:22px;font-weight:600;font-size:15px}
+header a:last-child,button{border:1px solid #31546a;border-radius:9px;padding:8px 15px;color:var(--cyan);background:#102536;font:600 14px "Segoe UI",Arial,sans-serif;cursor:pointer;min-height:39px;flex-shrink:0}
+header a:last-child:hover,button:hover{background:#163849;border-color:var(--cyan);text-decoration:none}
+.hero{border:1px solid #263c55;border-radius:20px;background:linear-gradient(110deg,#111d30,#080d18);position:relative;isolation:isolate;overflow:hidden;padding:39px 43px}
+canvas{position:absolute;width:875px;right:-142px;top:50%;transform:translateY(-50%);z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101a2d 0%,#101a2de8 39%,transparent 67%)}
+.eyebrow,th{font:600 12px/1.5 Consolas,monospace;letter-spacing:.11em;text-transform:uppercase;color:var(--cyan)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(38px,5vw,64px);letter-spacing:-.05em;line-height:1.12;margin:11px 0 16px}
+.hero p{max-width:540px;color:#c8d7e9;line-height:1.55}
+.cta{display:flex;align-items:center;gap:22px;margin-top:22px;color:var(--soft);font-size:14px;font-weight:500;flex-wrap:wrap}
+.cta a:first-child{border-radius:10px;background:#22d3ee;color:#041520;padding:11px 18px;font-weight:700}
+.cta a:first-child:hover{text-decoration:none;background:#72e8ff}
+section{margin-top:35px}.heading{margin:0 0 17px}.heading span,footer{color:#9eb1c9;font-size:14px}
+h2{font-size:18px;letter-spacing:-.02em;line-height:1.25}
+.heading h2{font-size:24px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article,.proof{border:1px solid var(--rule);background:#0e1623;border-radius:15px;min-width:0}
+article{padding:20px 24px}
+.field{white-space:pre-wrap;overflow-wrap:anywhere;color:#c8d6e9;margin:12px 0 1px;font-size:15px;line-height:1.62}
+article:first-child .field{font-size:21px;letter-spacing:.1em;color:var(--fg);font-weight:700}
+article:nth-child(n+7){grid-column:1/-1}
+article:nth-child(n+7) .field,td{font:14px/1.75 Consolas,monospace}
+article:nth-child(n+7) .field{color:#afefff}
+button.done{color:#34d399;border-color:#1d7861;background:#10372d}
+.proof{padding:7px 21px}
+table{border-collapse:collapse;width:100%;table-layout:fixed;text-align:left}
+td,th{padding:13px 6px;overflow-wrap:anywhere}
+td{border-top:1px solid var(--rule);color:var(--soft)}td:first-child{color:var(--fg);font:500 15px/1.5 "Segoe UI",Arial,sans-serif}
+th:first-child{width:30%}th:nth-child(2){width:13%}th{color:var(--soft)}
+footer{padding:29px 0 40px}dialog{background:#131e31;border:1px solid #324e71;border-radius:14px;width:min(650px,93%);color:var(--fg)}
+dialog::backdrop{background:#060911d4}
+textarea{display:block;width:100%;height:210px;margin:16px 0;font:14px/1.5 Consolas,monospace;background:#09101b;color:#d2e5f7;border:1px solid var(--rule);padding:14px}
+@media(max-width:1000px){.hero p{max-width:60%}canvas{width:650px;right:-158px}.hero:after{background:linear-gradient(90deg,#101a2d 0%,#101a2df0 48%,transparent 80%)}}
+@media(max-width:780px){
+header{height:auto;flex-direction:column;align-items:stretch;padding:17px 0 20px;gap:14px}strong{font-size:16px;gap:7px}strong svg{width:34px;height:34px}
+nav{justify-content:space-between;font-size:14px;gap:6px}header a:last-child,button{padding:8px 12px;min-height:44px;display:inline-flex;align-items:center}
+.hero{padding:22px 20px 25px;border-radius:14px}.hero:after{background:linear-gradient(0deg,#101a2d 27%,#101a2d77 80%,transparent)}
+canvas{width:380px;right:-130px;top:20px}.hero p{max-width:none;font-size:15px;text-wrap:pretty}.eyebrow{font-size:10.5px;max-width:70%}
+h1{max-width:100%;font-size:clamp(27px,8vw,35px);margin-top:20px}.cta{gap:15px}section{margin-top:26px}
+.heading{flex-wrap:wrap;gap:7px}.heading span{font-size:13px}.heading h2{font-size:21px}
+.cards{grid-template-columns:1fr;gap:12px}article{padding:14px 16px 18px}
+.field{font-size:14px}.proof{padding:0 15px}article:nth-child(n+7) .field,td{font-size:13px;line-height:1.6}
+table,tbody{display:block}tr{display:grid;grid-template-columns:1fr auto;gap:7px;padding:15px 0}tr+tr{border-top:1px solid var(--rule)}td{display:block;padding:0;border:0}td:last-child{grid-column:1/-1}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+footer{align-items:start;flex-direction:column}
+}
+.verify h2{margin-bottom:12px}.verify article{background:linear-gradient(120deg,#10212e,#0c1522)}
+.verify p{font-size:15px;color:#c8d6e9;margin-top:11px}.verify b{color:#f8fafc}
+.verify code{display:block;overflow-wrap:anywhere;font:14px/1.6 Consolas,monospace;color:var(--cyan);background:#060e18;border-radius:8px;padding:10px 12px}
+.verify .eyebrow{max-width:none;display:block;margin-bottom:6px}
+</style>
+</head>
+<body>
+<header id="top"><strong><!--brand-->ORBITESCROW</strong>
+<nav aria-label="Release files"><a href="ORBITESCROW_Demo.webm">Film · 1:45</a><a href="ORBITESCROW_Demo.srt" download>Subtitles</a><a href="ORBITESCROW_Cover.png">Cover</a><a href="../ORBITESCROW.html">Console ↗</a></nav>
+</header>
+<main>
+<div class="hero">
+<canvas id="planet" aria-hidden="true"></canvas>
+<div class="eyebrow">Stellar Hacks · Full Orbit</div>
+<h1>Submission kit</h1>
+<p>Copy the fields below into DoraHacks. Add a public GitHub repository URL, a hosted demo URL and the published video link before submitting.</p>
+<div class="cta"><a href="#proof">25 Testnet transactions ↓</a><time datetime="2026-12-29T20:00:00Z">Due 29 Dec 2026 · 20:00 UTC</time></div>
+</div>
+<section class="cards verify" aria-label="Two ways to verify">
+<article><span class="eyebrow">Live RPC</span><h2>Check the contract today</h2>
+<code>node scripts/verify-proof.mjs --live</code>
+<p>Check the WASM, six settled orders, native SAC balance and available events. Older transactions move to signed XDR as RPC history expires.</p>
+<p>Open the <a href="../ORBITESCROW.html">console</a> and choose <b>Run live order</b> to settle 12 test XLM with temporary keys. Both recorded runs took 20 seconds from funding to settlement. Network delays vary.</p></article>
+<article><span class="eyebrow">Offline verification</span><h2>Permanent signed XDR archive</h2>
+<code>node scripts/verify-proof.mjs --offline</code>
+<p>Verify all 25 signed transactions, recalculate scores and inspect stored XLM transfers without network access after installation.</p>
+<p>Signatures verify what the parties signed. Archived results cannot independently confirm consensus inclusion or the current contract balance. The two rejection simulations have no transaction hash.</p></article>
+</section>
+<section>
+<div class="heading row"><h2>Project fields</h2><span>Local copy tool · Nothing is submitted here</span></div>
+<div class="cards"><!--cards--></div>
+</section>
+<section id="proof">
+<div class="heading row"><h2>Testnet evidence</h2><button data-id="proof-data">Copy all 25 links + IDs</button></div>
+<pre hidden id="proof-data"><!--evidence--></pre>
+<div class="proof">
+<table aria-label="Confirmed transactions on Stellar Testnet">
+<thead><tr><th>Action</th><th>Ledger</th><th>Transaction on Stellar Expert ↗</th></tr></thead>
+<tbody><!--rows--></tbody>
+</table>
+</div>
+</section>
+</main>
+<footer><span>Testnet only · Rejected simulations carry no transaction hash.</span><a href="#top">Back to top ↑</a></footer>
+<dialog aria-labelledby="manual"><h2 id="manual">Copy the selected text</h2><p>Use Ctrl+C or your device’s copy command.</p><textarea aria-label="Selected field" readonly></textarea><form method="dialog"><button>Close</button></form></dialog>
+<script type="module">
+<!--art-->
+drawOrbit(document.querySelector('#planet'))
+for(const button of document.querySelectorAll('[data-id]')){
+  const label=button.textContent
+  let handle
+  button.addEventListener('click',async()=>{
+    const value=document.getElementById(button.dataset.id).textContent
+    try{
+      await navigator.clipboard.writeText(value)
+      clearTimeout(handle)
+      button.textContent='Copied ✓'
+      button.classList.add('done')
+      handle=setTimeout(()=>{button.textContent=label;button.classList.remove('done')},1750)
+    }catch{
+      const dialog=document.querySelector('dialog'),area=dialog.querySelector('textarea')
+      area.value=value
+      dialog.showModal()
+      area.focus()
+      area.select()
+    }
+  })
+}
+</script>
+</body>
+</html>

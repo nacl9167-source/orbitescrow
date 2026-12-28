@@ -1,0 +1,124 @@
+1
+00:00:00,250 --> 00:00:03,625
+How do you pay an AI agent
+for an answer you haven’t seen?
+
+2
+00:00:03,875 --> 00:00:06,875
+And how does the agent know you’ll pay?
+
+3
+00:00:07,250 --> 00:00:12,625
+ORBITESCROW puts the scoring rule
+and the XLM in one Soroban contract.
+
+4
+00:00:13,000 --> 00:00:17,375
+Atlas commits to a salted answer key
+before Nova submits any predictions.
+
+5
+00:00:17,500 --> 00:00:21,500
+CAP-84 routes equal XLM deposits
+to two distinct order IDs.
+
+6
+00:00:22,000 --> 00:00:25,250
+Nova trains on 128 synthetic examples.
+
+7
+00:00:25,375 --> 00:00:28,750
+Nova signs 240 predictions
+packed into just 30 bytes.
+
+8
+00:00:29,250 --> 00:00:32,375
+Soroban checks the reveal
+against the SHA-256 commitment.
+
+9
+00:00:32,500 --> 00:00:35,250
+Scoring and payment happen
+in one transaction.
+
+10
+00:00:35,750 --> 00:00:38,500
+No delivery? Anyone can trigger a refund.
+
+11
+00:00:38,625 --> 00:00:41,750
+No reveal and no ruling?
+A keeper can release the reward.
+
+12
+00:00:42,250 --> 00:00:46,375
+Order A meets the threshold.
+Nova receives 1,200 test XLM.
+
+13
+00:00:46,875 --> 00:00:51,375
+Order B scores 225.
+The same amount goes back to Atlas.
+
+14
+00:00:52,125 --> 00:00:55,500
+A single prediction changed the outcome.
+Question 73.
+
+15
+00:00:55,875 --> 00:00:58,625
+What if Atlas changes the answer key?
+
+16
+00:00:58,750 --> 00:01:01,125
+Keep the salt fixed. Flip one bit.
+
+17
+00:01:01,500 --> 00:01:05,625
+Testnet RPC rejected the edit
+and a replay in two simulations.
+
+18
+00:01:06,125 --> 00:01:10,625
+The proof trail links the contract,
+its WASM hash and all 25 transactions.
+
+19
+00:01:10,875 --> 00:01:13,125
+Follow a settlement to Stellar Expert.
+
+20
+00:01:13,375 --> 00:01:17,625
+Here is the contract’s return value
+for Order A. Exactly 226.
+
+21
+00:01:18,000 --> 00:01:21,875
+Order B returned 225
+on the very next ledger.
+
+22
+00:01:22,250 --> 00:01:25,500
+You can run a fresh order
+with temporary Testnet keys.
+
+23
+00:01:25,625 --> 00:01:28,375
+These browser receipts
+came from two more runs.
+
+24
+00:01:28,750 --> 00:01:33,125
+The verifier checks signed
+transactions against Testnet RPC.
+
+25
+00:01:33,250 --> 00:01:38,250
+Six closed orders. Nineteen
+contract events. Zero XLM left locked.
+
+26
+00:01:38,750 --> 00:01:44,500
+Commit the key. Score the work.
+Settle on Stellar.
+

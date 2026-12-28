@@ -1,0 +1,14 @@
+[workspace]
+members = ["contracts/orbit_escrow", "contracts/orbit_escrow/soroban"]
+resolver = "2"
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

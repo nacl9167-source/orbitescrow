@@ -1,0 +1,137 @@
+{
+  "schema": "orbitescrow.testnet.v1",
+  "network": "Stellar Testnet",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "protocol": "Stellar Classic",
+  "driver": "Node Ed25519 + Stellar Classic XDR",
+  "contractId": null,
+  "accounts": {
+    "employer": "GDXBIWSSLVASUBPF2X4HWJJDZQKONXLO7HLF4WEEIFVJ2ROKI6ZW23LJ",
+    "worker": "GAMRZ3KGC66BW7TYT3L5KRCKLDMUQKW7LGLUQXNGUPYULPH4SHHUFA5K",
+    "escrow": "GD6UKL475GRPYELT7TSN37LG66CCGSTRLOC7O3DG5KOAYPYCSDB6ZSTR"
+  },
+  "budgetXlm": 7500,
+  "openingXlm": {
+    "worker": 6,
+    "escrow": 7512
+  },
+  "transactions": [
+    {
+      "kind": "friendbot",
+      "hash": "8f07958f85775e0b9ccfd04f803f5e9047c4a26972fb9dcec153670125ec359b",
+      "ledger": 6445483,
+      "at": "2026-12-26T02:11:15Z",
+      "source": "GB46HXL6UYDNCPK54HVXNULGJEZGFBXY4URKRNAWWXTPBOCEHDRALDQK",
+      "feeStroops": 100,
+      "operationCount": 1,
+      "expertUrl": "https://stellar.expert/explorer/testnet/tx/8f07958f85775e0b9ccfd04f803f5e9047c4a26972fb9dcec153670125ec359b"
+    },
+    {
+      "kind": "open",
+      "hash": "715ee9b8d81d7eb383351f6839dc7bd4a40aaeba28e093c0784d8c98665efba1",
+      "ledger": 6445484,
+      "at": "2026-12-26T02:11:20Z",
+      "source": "GDXBIWSSLVASUBPF2X4HWJJDZQKONXLO7HLF4WEEIFVJ2ROKI6ZW23LJ",
+      "feeStroops": 200,
+      "operationCount": 2,
+      "expertUrl": "https://stellar.expert/explorer/testnet/tx/715ee9b8d81d7eb383351f6839dc7bd4a40aaeba28e093c0784d8c98665efba1"
+    },
+    {
+      "kind": "lock",
+      "hash": "f80aeeb50196aca8d33b15632c8652c0d2a37a53ae6be90203b0ff540b52f158",
+      "ledger": 6445485,
+      "at": "2026-12-26T02:11:25Z",
+      "source": "GD6UKL475GRPYELT7TSN37LG66CCGSTRLOC7O3DG5KOAYPYCSDB6ZSTR",
+      "feeStroops": 800,
+      "operationCount": 8,
+      "expertUrl": "https://stellar.expert/explorer/testnet/tx/f80aeeb50196aca8d33b15632c8652c0d2a37a53ae6be90203b0ff540b52f158"
+    },
+    {
+      "kind": "release",
+      "milestoneId": 1,
+      "hash": "071a204850dcde927b76fdafb1233984abac0072d8c96b661adf30477a1bd251",
+      "ledger": 6445486,
+      "at": "2026-12-26T02:11:30Z",
+      "source": "GAMRZ3KGC66BW7TYT3L5KRCKLDMUQKW7LGLUQXNGUPYULPH4SHHUFA5K",
+      "feeStroops": 200,
+      "operationCount": 2,
+      "expertUrl": "https://stellar.expert/explorer/testnet/tx/071a204850dcde927b76fdafb1233984abac0072d8c96b661adf30477a1bd251"
+    },
+    {
+      "kind": "release",
+      "milestoneId": 2,
+      "hash": "5f75b7093e6a843d3a1587e9528511d206629c4f0d7b68349e7ec526c140b5cb",
+      "ledger": 6445487,
+      "at": "2026-12-26T02:11:35Z",
+      "source": "GAMRZ3KGC66BW7TYT3L5KRCKLDMUQKW7LGLUQXNGUPYULPH4SHHUFA5K",
+      "feeStroops": 200,
+      "operationCount": 2,
+      "expertUrl": "https://stellar.expert/explorer/testnet/tx/5f75b7093e6a843d3a1587e9528511d206629c4f0d7b68349e7ec526c140b5cb"
+    },
+    {
+      "kind": "release",
+      "milestoneId": 3,
+      "hash": "cf98744484c9ca65528308c3157b2893d9cb138877d47930319886af8658eaa9",
+      "ledger": 6445488,
+      "at": "2026-12-26T02:11:40Z",
+      "source": "GAMRZ3KGC66BW7TYT3L5KRCKLDMUQKW7LGLUQXNGUPYULPH4SHHUFA5K",
+      "feeStroops": 200,
+      "operationCount": 2,
+      "expertUrl": "https://stellar.expert/explorer/testnet/tx/cf98744484c9ca65528308c3157b2893d9cb138877d47930319886af8658eaa9"
+    },
+    {
+      "kind": "refund",
+      "milestoneId": 4,
+      "hash": "b9eea3351704ad5849b253a0277b782f072bf5628e35ed76a22e08293a002426",
+      "ledger": 6445512,
+      "at": "2026-12-26T02:13:40Z",
+      "source": "GDXBIWSSLVASUBPF2X4HWJJDZQKONXLO7HLF4WEEIFVJ2ROKI6ZW23LJ",
+      "feeStroops": 100,
+      "operationCount": 1,
+      "expertUrl": "https://stellar.expert/explorer/testnet/tx/b9eea3351704ad5849b253a0277b782f072bf5628e35ed76a22e08293a002426"
+    }
+  ],
+  "milestones": [
+    {
+      "id": 1,
+      "title": "Dataset preparation",
+      "amount": 1200,
+      "sha256": "7f50f384a25080b38f73d0e4595782f19e28cc79d03b239b825009753765c509",
+      "deadline": 1798251177,
+      "balanceId": "0000000028b7cfb3b16c6183b92903824862b2411ba80db3e0180455600d57f71707e363",
+      "state": "released",
+      "txHash": "071a204850dcde927b76fdafb1233984abac0072d8c96b661adf30477a1bd251"
+    },
+    {
+      "id": 2,
+      "title": "Model benchmark",
+      "amount": 2400,
+      "sha256": "d073b7b7640900c513d9bee97fbf02170980c9a2de629d671ea1a215d123e969",
+      "deadline": 1798251189,
+      "balanceId": "000000007d68e094f81813ebf0750e5a91d8d5101482ea74209073268c02c19d05707f22",
+      "state": "released",
+      "txHash": "5f75b7093e6a843d3a1587e9528511d206629c4f0d7b68349e7ec526c140b5cb"
+    },
+    {
+      "id": 3,
+      "title": "Safety analysis",
+      "amount": 3000,
+      "sha256": "a97b533b4f103f2984f44b69ff57b4d78c31502e7704c1c145eafb4f98441f21",
+      "deadline": 1798251201,
+      "balanceId": "00000000c5b39c842291a6f9b22fce7406312e5114f253e4cd54e0c43489981516404ae2",
+      "state": "released",
+      "txHash": "cf98744484c9ca65528308c3157b2893d9cb138877d47930319886af8658eaa9"
+    },
+    {
+      "id": 4,
+      "title": "Final report",
+      "amount": 900,
+      "sha256": "ba84363c2ab9b89ceca6ed0679f0240d780ee67ab460e35377323dd85c9caedf",
+      "deadline": 1798251213,
+      "balanceId": "000000003dda19d40356ef9f8902c48142d611c050fe3f3c3334d6c24473ca8fd981fea6",
+      "state": "refunded",
+      "txHash": "b9eea3351704ad5849b253a0277b782f072bf5628e35ed76a22e08293a002426"
+    }
+  ],
+  "completedAt": "2026-12-26T02:13:40Z"
+}

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.zip binary
+*.wasm binary
+*.webm binary
+# Preserve SRT cue separators and SDK template strings verbatim.
+*.srt text eol=lf whitespace=-blank-at-eof
+ORBITESCROW.html text eol=lf -diff linguist-generated=true
+release/ORBITESCROW_Submission.html linguist-generated=true
